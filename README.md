@@ -111,9 +111,9 @@ El archivo queda en `build\app\outputs\flutter-apk\app-release.apk`. Lo pasas al
 
 ## Capturas de la app funcionando
 
-![App corriendo en el celular](capturas/app/pantalla_principal.png)
+Capturas tomadas en el celular con la app corriendo:
 
-_Captura pendiente: segunda pantalla o flujo principal_
+<img src="capturas/app/app_1.jpg" alt="Pantalla para unirse o crear una sala" width="240">
 
 ## Pruebas con TDD, ronda por ronda
 
